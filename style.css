@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Azeret+Mono:ital,wght@0,100..900;1,100..900&family=Bitcount+Prop+Single:wght@100..900&family=Comfortaa:wght@300..700&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Figtree:ital,wght@0,300..900;1,300..900&family=Fugaz+One&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lilita+One&family=M+PLUS+Rounded+1c&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=PT+Mono&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik+Spray+Paint&family=Sekuya&family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap');*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Roboto';
+    height: 74vh;
+    background: linear-gradient(135deg, #2c2153, #7c3aed);
+}
+
+.container{
+    width: 600px;
+    min-height: 300px;
+    margin: 200px auto;
+    background-color: white;
+    border-radius: 16px;
+    text-align: center;
+    padding: 20px;
+    box-shadow: 0 10px 30px rgb(22, 16, 135);
+}
+
+#h1{
+  font-size: 35px;
+}
+
+#btn{
+    margin-top: 25px;
+    background-color: #4f46e5;
+    border: none;
+    width: 170px;
+    height: 40px;
+    border-radius: 8px;
+    color: white;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+#btn:hover{
+    cursor: pointer;
+    background-color: #3630b2;
+}
+
+button:disabled {
+    background: rgb(91, 91, 91);
+    cursor: not-allowed;
+}
+
+#loading{
+    color: rgb(91, 91, 91);
+    margin-top: 10px;
+    display: none;
+}
+
+#text{
+    width: 500px;
+    min-height: 120px;
+    border: 2px solid #e5e7eb;
+    border-radius: 12px;
+    background: #f9fafb;
+    margin-left: 29.5px;
+    margin-top: 28px;
+    padding-top: 20px;
+}
+
+#p{
+    font-size: 20px;
+    color: rgb(91, 91, 91);
+}
+
+#name{
+    color: rgb(91, 91, 91);
+    margin-top: 20px;
+    display: none;
+}
